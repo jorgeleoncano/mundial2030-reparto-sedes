@@ -1,0 +1,10 @@
+id,nombre_externo,lat,lon,fuente
+BER,Santiago Bernabéu,40.45306,-3.68835,github.com/jokecamp/FootballData (other/stadiums-with-GPS-coordinates.csv)
+CAM,Camp Nou,41.38087,2.122802,github.com/jokecamp/FootballData (other/stadiums-with-GPS-coordinates.csv)
+RCD,Cornellà-El Prat,41.347861,2.075667,github.com/jokecamp/FootballData (other/stadiums-with-GPS-coordinates.csv)
+SMA,San Mamés,43.264284,-2.950366,github.com/jokecamp/FootballData (other/stadiums-with-GPS-coordinates.csv)
+ANO,Anoeta,43.301378,-1.973617,github.com/jokecamp/FootballData (other/stadiums-with-GPS-coordinates.csv)
+ROM,La Romareda,41.636592,-0.901822,github.com/jokecamp/FootballData (other/stadiums-with-GPS-coordinates.csv)
+RIA,Riazor,43.368714,-8.417516,github.com/jokecamp/FootballData (other/stadiums-with-GPS-coordinates.csv)
+ROS,La Rosaleda,36.734092,-4.426422,github.com/jokecamp/FootballData (other/stadiums-with-GPS-coordinates.csv)
+BAL,Balaídos,42.211842,-8.739711,github.com/jokecamp/FootballData (other/stadiums-with-GPS-coordinates.csv)

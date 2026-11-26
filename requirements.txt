@@ -1,0 +1,5 @@
+pyomo>=6.7
+pandas>=2.0
+matplotlib>=3.7
+notebook
+# Además hace falta Gurobi, que no se instala con este archivo (ver LEEME.md)

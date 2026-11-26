@@ -1,0 +1,23 @@
+id,estadio,ciudad,area,pais,capacidad,lat,lon,estado,fuente
+BER,Santiago Bernabéu,Madrid,Madrid,ES,78297,40.4531,-3.6883,confirmado,The Objective (2024): capacidad en 2030 de la candidatura
+MET,Metropolitano,Madrid,Madrid,ES,70650,40.4362,-3.5995,confirmado,The Objective (2024): capacidad en 2030 de la candidatura
+CAM,Camp Nou,Barcelona,Barcelona,ES,103447,41.3809,2.1228,confirmado,The Objective (2024): capacidad en 2030 de la candidatura
+RCD,RCDE Stadium,Cornellà-El Prat,Barcelona,ES,40259,41.3479,2.0756,confirmado,The Objective (2024): capacidad en 2030 de la candidatura
+CAR,La Cartuja,Sevilla,Sevilla,ES,71000,37.4172,-6.0046,confirmado,The Objective (2024): capacidad en 2030 de la candidatura
+SMA,San Mamés,Bilbao,Bilbao,ES,53633,43.2642,-2.9494,confirmado,The Objective (2024): capacidad en 2030 de la candidatura
+ANO,Anoeta,San Sebastián,San Sebastián,ES,42300,43.3014,-1.9737,confirmado,The Objective (2024): capacidad en 2030 de la candidatura
+ROM,Nueva Romareda,Zaragoza,Zaragoza,ES,43144,41.6366,-0.9017,confirmado,The Objective (2024): capacidad en 2030 de la candidatura
+GCA,Estadio de Gran Canaria,Las Palmas,Las Palmas,ES,44500,28.1003,-15.4567,confirmado,The Objective (2024): capacidad en 2030 de la candidatura
+RIA,Riazor,A Coruña,A Coruña,ES,48015,43.3687,-8.4174,retirado,The Objective (2024): capacidad en 2030 de la candidatura
+ROS,La Rosaleda,Málaga,Málaga,ES,45000,36.734,-4.4264,retirado,The Objective (2024): capacidad en 2030 de la candidatura
+MES,Nou Mestalla,Valencia,Valencia,ES,70000,39.4896,-0.3963,candidato,Brainsre News (2026)
+BAL,Balaídos,Vigo,Vigo,ES,40000,42.2118,-8.7397,candidato,Supuesto nuestro (capacidad todavía sin definir)
+LUZ,Estádio da Luz,Lisboa,Lisboa,PT,68100,38.7527,-9.1847,confirmado,Excélsior (2026)
+ALV,Estádio José Alvalade,Lisboa,Lisboa,PT,52095,38.7612,-9.1608,confirmado,Excélsior (2026)
+DRA,Estádio do Dragão,Oporto,Oporto,PT,50033,41.1618,-8.5836,confirmado,Excélsior (2026)
+HAS,Grand Stade Hassan II,Casablanca (Benslimane),Casablanca,MA,115000,33.722,-7.3,confirmado,Excélsior (2026)
+RAB,Prince Moulay Abdellah,Rabat,Rabat,MA,68700,33.9597,-6.8891,confirmado,Excélsior (2026)
+TAN,Grand Stade de Tanger,Tánger,Tánger,MA,75600,35.741,-5.858,confirmado,Excélsior (2026)
+MRK,Grand Stade de Marrakech,Marrakech,Marrakech,MA,45250,31.7064,-7.9806,confirmado,Excélsior (2026)
+AGA,Grand Stade d'Agadir,Agadir,Agadir,MA,46000,30.4271,-9.5405,confirmado,Excélsior (2026)
+FES,Complexe Sportif de Fès,Fez,Fez,MA,55800,33.9975,-4.9667,confirmado,Excélsior (2026)
