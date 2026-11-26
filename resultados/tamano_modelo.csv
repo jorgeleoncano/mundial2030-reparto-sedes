@@ -1,0 +1,15 @@
+constraint,filas,activa
+c1,5,True
+c2,6,True
+c3,108,True
+c4,18,True
+c5,18,True
+c6,18,True
+c7_min,1,True
+c7_max,1,True
+c8,18,True
+c9,3,True
+c10,3,True
+c11,1,True
+c12,765,False
+c13,4,True

@@ -1,0 +1,19 @@
+caso,quitado,pais,hay_plan,estadios,viaje_km,asistencia,peor_grupo_km,asignaciones_ES,asignaciones_PT,asignaciones_MA,ahorro_km
+Santiago Bernabéu,BER,ES,True,17.0,9657.03,4215097.0,1888.19,11.0,4.0,9.0,477.31
+Metropolitano,MET,ES,True,17.0,9649.87,4237620.0,1888.19,11.0,4.0,9.0,484.47
+Camp Nou,CAM,ES,True,17.0,9686.89,4139524.0,1888.19,11.0,4.0,9.0,447.44
+RCDE Stadium,RCD,ES,True,17.0,9700.48,4328519.0,1888.19,11.0,4.0,9.0,433.85
+La Cartuja,CAR,ES,True,17.0,10006.22,4205921.0,1888.19,11.0,4.0,9.0,128.11
+San Mamés,SMA,ES,True,17.0,11011.56,4382835.0,1888.19,10.0,4.0,10.0,-877.23
+Anoeta,ANO,ES,True,17.0,10818.13,4439330.0,1888.19,10.0,4.0,10.0,-683.8
+Nueva Romareda,ROM,ES,True,17.0,10608.59,4458771.0,1888.19,11.0,3.0,10.0,-474.26
+Estadio de Gran Canaria,GCA,ES,True,17.0,8598.67,4436369.0,1462.77,11.0,4.0,9.0,1535.67
+Estádio da Luz,LUZ,PT,True,17.0,9668.66,4359235.0,1888.19,12.0,2.0,10.0,465.68
+Estádio José Alvalade,ALV,PT,True,17.0,9673.88,4407106.0,1888.19,12.0,2.0,10.0,460.45
+Estádio do Dragão,DRA,PT,False,,,,,,,,
+Grand Stade Hassan II,HAS,MA,True,17.0,10961.18,3897250.0,1888.19,12.0,4.0,8.0,-826.84
+Prince Moulay Abdellah,RAB,MA,True,17.0,11160.54,4101834.0,1888.19,13.0,4.0,7.0,-1026.2
+Grand Stade de Tanger,TAN,MA,True,17.0,10731.8,4192163.0,1888.19,12.0,4.0,8.0,-597.47
+Grand Stade de Marrakech,MRK,MA,True,17.0,10107.24,4502354.0,1888.19,13.0,3.0,8.0,27.09
+Grand Stade d'Agadir,AGA,MA,True,17.0,10692.13,4500111.0,2473.08,13.0,3.0,8.0,-557.8
+Complexe Sportif de Fès,FES,MA,True,17.0,9912.69,4251384.0,1888.19,12.0,4.0,8.0,221.65

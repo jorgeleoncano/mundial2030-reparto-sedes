@@ -1,0 +1,13 @@
+grupo,tipo,slot,dias,estadio_1,estadio_2,nombre_1,nombre_2,ciudad_1,ciudad_2,distancia_km,viajes,viaje_km,asistencia
+MAR,MAR,1,"13, 19, 25",HAS,RAB,Grand Stade Hassan II,Prince Moulay Abdellah,Casablanca (Benslimane),Rabat,46.25,4,184.99,549447
+POR,POR,1,"13, 19, 25",LUZ,ALV,Estádio da Luz,Estádio José Alvalade,Lisboa,Lisboa,2.28,4,9.11,359503
+ESP,ESP,2,"14, 20, 26",BER,MET,Santiago Bernabéu,Metropolitano,Madrid,Madrid,7.75,4,30.98,445500
+N1,NOR,2,"14, 20, 26",CAM,RCD,Camp Nou,RCDE Stadium,Barcelona,Cornellà-El Prat,5.38,4,21.53,429825
+C1,CEN,3,"15, 21, 27",GCA,AGA,Estadio de Gran Canaria,Grand Stade d'Agadir,Las Palmas,Agadir,629.4,3,1888.19,226319
+N2,NOR,3,"15, 21, 27",ANO,ROM,Anoeta,Nueva Romareda,San Sebastián,Zaragoza,204.93,4,819.73,255563
+C2,CEN,4,"16, 22, 28",ALV,DRA,Estádio José Alvalade,Estádio do Dragão,Lisboa,Oporto,271.43,3,814.28,255582
+C3,CEN,4,"16, 22, 28",MRK,FES,Grand Stade de Marrakech,Complexe Sportif de Fès,Marrakech,Fez,379.65,3,1138.95,257126
+N3,NOR,5,"17, 23, 29",BER,MET,Santiago Bernabéu,Metropolitano,Madrid,Madrid,7.75,4,30.98,445500
+N4,NOR,5,"17, 23, 29",CAM,RCD,Camp Nou,RCDE Stadium,Barcelona,Cornellà-El Prat,5.38,4,21.53,429825
+N5,NOR,6,"18, 24, 30",CAR,TAN,La Cartuja,Grand Stade de Tanger,Sevilla,Tánger,186.84,4,747.38,438481
+N6,NOR,6,"18, 24, 30",SMA,ANO,San Mamés,Anoeta,Bilbao,San Sebastián,79.09,4,316.35,286936

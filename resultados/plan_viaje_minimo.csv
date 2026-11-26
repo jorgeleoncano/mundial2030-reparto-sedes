@@ -1,0 +1,13 @@
+grupo,tipo,slot,dias,estadio_1,estadio_2,nombre_1,nombre_2,ciudad_1,ciudad_2,distancia_km,viajes,viaje_km,asistencia
+N1,NOR,1,"13, 19, 25",SMA,ANO,San Mamés,Anoeta,Bilbao,San Sebastián,79.09,4,316.35,286936
+POR,POR,1,"13, 19, 25",ALV,DRA,Estádio José Alvalade,Estádio do Dragão,Lisboa,Oporto,271.43,4,1085.71,305465
+ESP,ESP,2,"14, 20, 26",MET,ROM,Metropolitano,Nueva Romareda,Madrid,Zaragoza,262.69,4,1050.76,340358
+MAR,MAR,2,"14, 20, 26",HAS,RAB,Grand Stade Hassan II,Prince Moulay Abdellah,Casablanca (Benslimane),Rabat,46.25,4,184.99,549447
+C1,CEN,3,"15, 21, 27",CAR,LUZ,La Cartuja,Estádio da Luz,Sevilla,Lisboa,315.44,3,946.31,348152
+C2,CEN,3,"15, 21, 27",GCA,AGA,Estadio de Gran Canaria,Grand Stade d'Agadir,Las Palmas,Agadir,629.4,3,1888.19,226319
+C3,CEN,4,"16, 22, 28",BER,CAM,Santiago Bernabéu,Camp Nou,Madrid,Barcelona,498.96,3,1496.87,442158
+N2,NOR,4,"16, 22, 28",SMA,ANO,San Mamés,Anoeta,Bilbao,San Sebastián,79.09,4,316.35,286936
+N3,NOR,5,"17, 23, 29",HAS,RAB,Grand Stade Hassan II,Prince Moulay Abdellah,Casablanca (Benslimane),Rabat,46.25,4,184.99,549447
+N4,NOR,5,"17, 23, 29",RCD,ROM,RCDE Stadium,Nueva Romareda,Cornellà-El Prat,Zaragoza,250.04,4,1000.14,249458
+N5,NOR,6,"18, 24, 30",MRK,AGA,Grand Stade de Marrakech,Grand Stade d'Agadir,Marrakech,Agadir,205.69,4,822.75,272929
+N6,NOR,6,"18, 24, 30",TAN,FES,Grand Stade de Tanger,Complexe Sportif de Fès,Tánger,Fez,210.23,4,840.91,393017

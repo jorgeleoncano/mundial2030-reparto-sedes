@@ -1,0 +1,5 @@
+caso,hay_plan,estadios,viaje_km,asistencia,peor_grupo_km,asignaciones_ES,asignaciones_PT,asignaciones_MA
+Caso base,True,18.0,10134.33,4250621.0,1888.19,12.0,3.0,9.0
+2 días entre partidos en vez de 3,True,18.0,10134.33,4250621.0,1888.19,12.0,3.0,9.0
+Cada grupo dentro de un solo país,True,18.0,12198.6,4280696.0,4080.57,12.0,4.0,8.0
+Estadios de un grupo a 300 km como mucho,False,,,,,,,

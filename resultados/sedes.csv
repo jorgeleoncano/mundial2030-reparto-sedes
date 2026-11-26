@@ -1,0 +1,8 @@
+caso,hay_plan,estadios,viaje_km,asistencia,peor_grupo_km,asignaciones_ES,asignaciones_PT,asignaciones_MA,asistencia_maxima
+Lista de hoy (18),True,18,10134.33,4250621,1888.19,12,3,9,4773340
+Añadir Valencia,True,19,10253.83,4330947,1888.19,12,3,9,4771396
+Añadir Vigo,True,19,10287.87,4232974,1888.19,11,4,9,4684800
+Añadir Valencia y Vigo,True,20,10407.36,4313300,1888.19,11,4,9,4681809
+Volver a meter Málaga y A Coruña,True,20,10941.01,4339756,1888.19,11,4,9,4627873
+Quitar Metropolitano y RCDE Stadium,True,16,9024.09,4371097,1888.19,10,4,10,4802135
+Quitar Anoeta,True,17,10818.13,4439330,1888.19,10,4,10,4850109

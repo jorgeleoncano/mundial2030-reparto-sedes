@@ -1,0 +1,16 @@
+caso,hay_plan,estadios,viaje_km,asistencia,peor_grupo_km,asignaciones_ES,asignaciones_PT,asignaciones_MA,pais,minimo
+"Marruecos, al menos 9 asignaciones",True,18.0,10134.33,4250621.0,1888.19,12.0,3.0,9.0,MA,9
+"Marruecos, al menos 10 asignaciones",True,18.0,10384.48,4424954.0,1888.19,11.0,3.0,10.0,MA,10
+"Marruecos, al menos 11 asignaciones",True,18.0,10658.89,4356703.0,1888.19,10.0,3.0,11.0,MA,11
+"Marruecos, al menos 12 asignaciones",True,18.0,12584.62,4447084.0,2373.26,9.0,3.0,12.0,MA,12
+"Portugal, al menos 3 asignaciones",True,18.0,10134.33,4250621.0,1888.19,12.0,3.0,9.0,PT,3
+"Portugal, al menos 4 asignaciones",True,18.0,10385.22,4329635.0,1888.19,11.0,4.0,9.0,PT,4
+"Portugal, al menos 5 asignaciones",True,18.0,10903.69,4269150.0,1888.19,10.0,5.0,9.0,PT,5
+"Portugal, al menos 6 asignaciones",True,18.0,11667.79,4421051.0,1888.19,9.0,6.0,9.0,PT,6
+"España, al menos 12 asignaciones",True,18.0,10134.33,4250621.0,1888.19,12.0,3.0,9.0,ES,12
+"España, al menos 13 asignaciones",True,18.0,10565.04,4119017.0,1888.19,13.0,3.0,8.0,ES,13
+"España, al menos 14 asignaciones",True,18.0,11370.78,4038682.0,1888.19,14.0,3.0,7.0,ES,14
+"España, al menos 15 asignaciones",True,18.0,12400.42,4289856.0,1950.36,15.0,3.0,6.0,ES,15
+"España, al menos 16 asignaciones",False,,,,,,,,ES,16
+"España, al menos 17 asignaciones",False,,,,,,,,ES,17
+"España, al menos 18 asignaciones",False,,,,,,,,ES,18

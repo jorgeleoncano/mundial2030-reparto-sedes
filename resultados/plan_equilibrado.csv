@@ -1,0 +1,13 @@
+grupo,tipo,slot,dias,estadio_1,estadio_2,nombre_1,nombre_2,ciudad_1,ciudad_2,distancia_km,viajes,viaje_km,asistencia
+N1,NOR,1,"13, 19, 25",CAR,TAN,La Cartuja,Grand Stade de Tanger,Sevilla,Tánger,186.84,4,747.38,438481
+POR,POR,1,"13, 19, 25",LUZ,DRA,Estádio da Luz,Estádio do Dragão,Lisboa,Oporto,272.73,4,1090.93,353336
+ESP,ESP,2,"14, 20, 26",MET,CAM,Metropolitano,Camp Nou,Madrid,Barcelona,492.12,4,1968.48,520724
+MAR,MAR,2,"14, 20, 26",HAS,RAB,Grand Stade Hassan II,Prince Moulay Abdellah,Casablanca (Benslimane),Rabat,46.25,4,184.99,549447
+C1,CEN,3,"15, 21, 27",BER,RCD,Santiago Bernabéu,RCDE Stadium,Madrid,Cornellà-El Prat,494.45,3,1483.34,314463
+C2,CEN,3,"15, 21, 27",GCA,AGA,Estadio de Gran Canaria,Grand Stade d'Agadir,Las Palmas,Agadir,629.4,3,1888.19,226319
+C3,CEN,4,"16, 22, 28",CAR,ALV,La Cartuja,Estádio José Alvalade,Sevilla,Lisboa,314.03,3,942.08,316238
+N2,NOR,4,"16, 22, 28",TAN,FES,Grand Stade de Tanger,Complexe Sportif de Fès,Tánger,Fez,210.23,4,840.91,393017
+N3,NOR,5,"17, 23, 29",CAM,ROM,Camp Nou,Nueva Romareda,Barcelona,Zaragoza,253.43,4,1013.73,438454
+N4,NOR,5,"17, 23, 29",HAS,RAB,Grand Stade Hassan II,Prince Moulay Abdellah,Casablanca (Benslimane),Rabat,46.25,4,184.99,549447
+N5,NOR,6,"18, 24, 30",MRK,AGA,Grand Stade de Marrakech,Grand Stade d'Agadir,Marrakech,Agadir,205.69,4,822.75,272929
+N6,NOR,6,"18, 24, 30",SMA,ANO,San Mamés,Anoeta,Bilbao,San Sebastián,79.09,4,316.35,286936

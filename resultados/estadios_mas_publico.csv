@@ -1,0 +1,19 @@
+estadio,nombre,ciudad,pais,capacidad,grupos,que_grupos,partidos,dias,asistencia
+BER,Santiago Bernabéu,Madrid,ES,78297,2,C1 N5,6,15 18 21 24 27 30,468372
+MET,Metropolitano,Madrid,ES,70650,2,ESP N4,6,14 17 20 23 26 29,422628
+CAM,Camp Nou,Barcelona,ES,103447,2,ESP N4,6,14 17 20 23 26 29,618822
+RCD,RCDE Stadium,Cornellà-El Prat,ES,40259,1,C3,2,22 28,80276
+CAR,La Cartuja,Sevilla,ES,71000,2,N1 C3,6,13 16 19 22 25 28,424722
+SMA,San Mamés,Bilbao,ES,53633,1,C2,3,15 21 27,160416
+ANO,Anoeta,San Sebastián,ES,42300,1,C2,2,21 27,84346
+ROM,Nueva Romareda,Zaragoza,ES,43144,1,C1,2,21 27,86030
+GCA,Estadio de Gran Canaria,Las Palmas,ES,44500,1,N6,3,18 24 30,133098
+LUZ,Estádio da Luz,Lisboa,PT,68100,1,POR,3,13 19 25,203688
+ALV,Estádio José Alvalade,Lisboa,PT,52095,1,N5,3,18 24 30,155817
+DRA,Estádio do Dragão,Oporto,PT,50033,1,POR,3,13 19 25,149649
+HAS,Grand Stade Hassan II,Casablanca (Benslimane),MA,115000,2,MAR N3,6,14 17 20 23 26 29,687930
+RAB,Prince Moulay Abdellah,Rabat,MA,68700,1,MAR,3,14 20 26,205482
+TAN,Grand Stade de Tanger,Tánger,MA,75600,2,N1 N2,6,13 16 19 22 25 28,452238
+MRK,Grand Stade de Marrakech,Marrakech,MA,45250,1,N3,3,17 23 29,135342
+AGA,Grand Stade d'Agadir,Agadir,MA,46000,1,N6,3,18 24 30,137586
+FES,Complexe Sportif de Fès,Fez,MA,55800,1,N2,3,16 22 28,166899
