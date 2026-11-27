@@ -61,7 +61,7 @@ El notebook va en el mismo orden que el informe y usa las mismas letras.
 | Sección 5: resultados | Parte 5 |
 | Sección 6: experimentos | Parte 6 |
 
-Los nombres son los del informe sin superíndices ni subíndices: `SF` es el set de estadios
+Los nombres son los del informe escritos en una sola línea: `SF` es el set de estadios
 comprometidos, `Ps` las parejas que contienen el estadio s, `KH` los tipos de los anfitriones,
 `PH` sus parejas, `W` las ventanas de descanso, `Tk` los slots de cada tipo de grupo, `Sc` y `Sm` los estadios de un país y de un área
 metropolitana, y `NSLOT`, `GMAX`, `NMIN`, `NMAX` y `HMIN` los parameters con superíndice. Los cuatro números de
